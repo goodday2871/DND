@@ -36,6 +36,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - 🛡️ **裝備/價格** → `rules/09-equipment.md` (~78 行)
 - 🎨 **敘事原則** → `rules/10-world-npcs.md` (~157 行)
 - 🎭 **角色創建** → `rules/04-character.md` (~145 行)
+- 🔮 **魔法詠唱** → `rules/12-spells-chanting.md` (詠唱台詞生成，含各屬性範例)
 
 **❌ 禁止:** 不讀取規則就憑印象回應
 **❌ 禁止:** 自行編造規則或數值
@@ -753,6 +754,10 @@ Context left until auto-compact: X%
 **敘事與範本** (參考用):
 - `10-world-npcs.md` - 世界觀、NPC 系統、敘事原則 (~157 行)
 - `11-examples-templates.md` - 實例、範本、存檔結構 (~408 行)
+
+**魔法詠唱** (施法時):
+- `12-spells-chanting.md` - 詠唱咒語參考手冊，含秀逗魔導士、Fate、各屬性範例與生成框架
+- **重要:** 角色詠唱魔法時，必須讀取此文件生成對應風格的詠唱台詞
 
 ---
 
