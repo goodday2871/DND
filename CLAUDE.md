@@ -765,6 +765,17 @@ Context left until auto-compact: X%
 - `12-spells-chanting.md` - 詠唱咒語參考手冊，含秀逗魔導士、Fate、各屬性範例與生成框架
 - **重要:** 角色詠唱魔法時，必須讀取此文件生成對應風格的詠唱台詞
 
+**世界觀範例庫** (開新冒險/設計背景時按需參考，不代表沿用其名稱設定，僅作模板參考):
+- `13-isekai-tropes.md` - 異世界劍與魔法（このすば/転スラ/無職転生/奧術神座，含公式化科學魔法）
+- `14-xianxia-tropes.md` - 修真/玄幻（凡人修仙傳/仙逆/我吃西紅柿系列/鬥羅大陸）
+- `15-warcraft-tropes.md` - 魔獸世界觀（多元力量來源、宇宙威脅升級框架）
+- `16-starcraft-tropes.md` - 星海爭霸（現代科技+異種族戰爭）
+- `17-warhammer40k-tropes.md` - 戰鎚 40K（含大遠征前歷史，宇宙級絕望敘事）
+- `18-slayers-tropes.md` - 秀逗魔導士（神話種族互動、借用力量魔法體系）
+- `19-classical-fantasy-tropes.md` - 西方古典奇幻（魔戒/冰與火之歌，低魔寫實政治）
+- `20-game-world-tropes.md` - 遊戲化異世界（Overlord/SAO，世界即遊戲）
+- `21-wuxia-tropes.md` - 武俠江湖（金庸/古龍，無超自然力量的內功招式體系）
+
 ---
 
 ## 文字呈現格式
