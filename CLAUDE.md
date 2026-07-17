@@ -37,6 +37,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - 🎨 **敘事原則** → `rules/10-world-npcs.md` (~157 行)
 - 🎭 **角色創建** → `rules/04-character.md` (~145 行)
 - 🔮 **魔法詠唱** → `rules/12-spells-chanting.md` (詠唱台詞生成，含各屬性範例)
+- ✍️ **文筆技巧/AI味診斷** → `rules/22-prose-craft.md` (心理距離、自由間接話語、敘事失敗模式修正)
+- ⚔️ **戰鬥場面文筆** → `rules/23-combat-craft.md` (冷兵器對決/魔法戰鬥/戰爭群戰的動作描寫技巧)
+- 🎬 **場景/情感文筆** → `rules/24-scene-emotion-craft.md` (場景描寫、感情戲、敘事顆粒度控制)
 
 **❌ 禁止:** 不讀取規則就憑印象回應
 **❌ 禁止:** 自行編造規則或數值
@@ -781,6 +784,11 @@ Context left until auto-compact: X%
 - `19-classical-fantasy-tropes.md` - 西方古典奇幻（魔戒/冰與火之歌，低魔寫實政治）
 - `20-game-world-tropes.md` - 遊戲化異世界（Overlord/SAO，世界即遊戲）
 - `21-wuxia-tropes.md` - 武俠江湖（金庸/古龍，無超自然力量的內功招式體系）
+
+**文筆技巧** (敘事讀起來平淡、AI 味重時參考):
+- `22-prose-craft.md` - 心理距離、自由間接話語、感官紮根、句子節奏；敘事失敗模式診斷（情緒貼標籤、資訊傾倒、張力過早解決等）；陳腔濫調與結構性重複自我檢查表
+- `23-combat-craft.md` - 戰鬥場面文筆：冷兵器對決（動詞不重複、側面觀戰者、頓悟靠視角觸發）、魔法戰鬥（代價具體可感、規則嵌在動作裡）、戰爭群戰（錨點角色、節奏起伏、戰後改變）
+- `24-scene-emotion-craft.md` - 場景描寫（感官過濾、辨識度細節）、情感戲（漸進堆疊、延遲滿足）、敘事顆粒度（Scene/Sequel 模型，何時該展開何時該一筆帶過）
 
 ---
 
