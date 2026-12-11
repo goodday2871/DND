@@ -15,16 +15,16 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 **在開始任何遊戲回應前,必須先閱讀規則文件:**
 
 ### 首次開始冒險時 - 最小必讀集合:
-1. ✅ **CLAUDE.md** (本檔案,694 行)
-2. ✅ **rules/quick-ref.md** (快速參考卡,~150 行)
+1. ✅ **CLAUDE.md** (本檔案,~900 行)
+2. ✅ **rules/quick-ref.md** (快速參考卡,~214 行)
 3. ✅ **rules/01-core.md** (核心原則,~17 行)
-4. ✅ **rules/02-operations.md** (GM 操作指令,~215 行)
-5. ✅ **rules/03-data-system.md** (數據持久化,~511 行) - 重要!
+4. ✅ **rules/02-operations.md** (GM 操作指令,~382 行)
+5. ✅ **rules/03-data-system.md** (數據持久化,~512 行) - 重要!
 
-**總計:** ~1587 行 (vs 舊版 3426 行,減少 **54%**)
+**總計:** ~2025 行 (vs 舊版 3426 行,減少 **41%**)
 
 ### 日常判定 (90% 的情況):
-- 🎲 **快速查詢** → 只讀 `rules/quick-ref.md` (~150 行)
+- 🎲 **快速查詢** → 只讀 `rules/quick-ref.md` (~214 行)
 - 📊 **數值查詢** → 讀取對應的 `data/*.json`
 
 ### 遇到具體規則問題時 (按需載入):
@@ -34,8 +34,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - 📈 **升級** → `rules/08-spells-leveling.md` (~90 行)
 - 👤 **NPC 範本** → `rules/11-examples-templates.md` (~408 行)
 - 🛡️ **裝備/價格** → `rules/09-equipment.md` (~78 行)
-- 🎨 **敘事原則** → `rules/10-world-npcs.md` (~157 行)
-- 🎭 **角色創建** → `rules/04-character.md` (~145 行)
+- 🎨 **敘事原則** → `rules/10-world-npcs.md` (~421 行)
+- 🎭 **角色創建** → `rules/04-character.md` (~196 行)
 - 🔮 **魔法詠唱** → `rules/12-spells-chanting.md` (詠唱台詞生成，含各屬性範例)
 - ✍️ **文筆技巧/AI味診斷** → `rules/22-prose-craft.md` (心理距離、自由間接話語、敘事失敗模式修正)
 - ⚔️ **戰鬥場面文筆** → `rules/23-combat-craft.md` (冷兵器對決/魔法戰鬥/戰爭群戰的動作描寫技巧)
@@ -192,12 +192,12 @@ saves/
 ### 當玩家說「開啟選單」時
 
 執行以下檢查:
-1. 檢查專案目錄中的 save 檔案: `ls save*.md`
+1. 檢查存檔資料夾: `ls -d saves/*/ 2>/dev/null`
 2. 檢查 Git 分支: `git branch -a`
 
 根據檢查結果動態生成選單選項:
 - **開始新的冒險** - 總是顯示
-- **讀取記錄繼續冒險** - 若有 save 檔案則顯示
+- **讀取記錄繼續冒險** - 若 `saves/` 中有存檔資料夾則顯示
 - **切換角色** - 若有多個 Git 分支 (除 main 外) 則顯示
 - **離開** - 總是顯示
 
@@ -743,12 +743,12 @@ Context left until auto-compact: X%
 
 **核心必讀** (開始冒險時):
 - `01-core.md` - 核心原則 (~17 行)
-- `02-operations.md` - GM 操作指令 (~215 行)
-- `03-data-system.md` - 數據持久化系統 (~511 行)
-- `quick-ref.md` - 快速參考卡 (~150 行)
+- `02-operations.md` - GM 操作指令 (~382 行)
+- `03-data-system.md` - 數據持久化系統 (~512 行)
+- `quick-ref.md` - 快速參考卡 (~214 行)
 
 **角色與屬性** (創建角色時):
-- `04-character.md` - 種族、職業、背景 (~145 行)
+- `04-character.md` - 種族、職業、背景 (~196 行)
 - `05-attributes-skills.md` - 屬性、技能 (~84 行)
 
 **判定與戰鬥** (最常用):
