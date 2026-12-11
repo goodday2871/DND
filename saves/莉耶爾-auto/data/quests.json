@@ -1,1 +1,25 @@
-{"quests":[]}
+{
+  "quests": [
+    {
+      "id": "quest_001",
+      "name": "第三十七次搜索隊",
+      "giver": "葛雷・巴斯坦",
+      "location": "界標避難所",
+      "description": "帶灰盾進入艾諾利亞大樹海，尋找失蹤的第三十七次搜索隊（含葛雷的弟弟米羅）",
+      "reward_gold": 0,
+      "reward_items": [],
+      "reward_other": [
+        "進城的身分證明",
+        "冒險者公會登記協助",
+        "住處與生活費",
+        "協助尋找莉耶爾要找的東西"
+      ],
+      "objectives": {
+        "找到搜索隊下落": false
+      },
+      "status": "accepted",
+      "accepted_at": "第2天晚上",
+      "completed_at": null
+    }
+  ]
+}

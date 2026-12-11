@@ -13,6 +13,30 @@
       ],
       "services": {},
       "nickname": "翡翠地獄（附近居民的稱呼）"
+    },
+    {
+      "id": "enoria_boundary_sign",
+      "name": "樹海界標（洛恩堡公會警告牌）",
+      "type": "landmark",
+      "first_visit": "第2天下午",
+      "description": "釘在樹海外緣大樹上的木牌，刻著：「警告。此處以內為艾諾利亞大樹海。秘銀級以下冒險者禁止進入。違者後果自負。洛恩堡冒險者公會」。木牌下方另有一道新的刀痕標記，以及一行小字：「第三十七次搜索隊，未歸」"
+    },
+    {
+      "id": "boundary_shelter",
+      "name": "界標避難所",
+      "type": "shelter",
+      "first_visit": "第2天傍晚",
+      "description": "洛恩堡公會在樹海外緣設置的石造避難小屋，距界標約十五分鐘路程。厚石牆，一扇包鐵木門，屋頂刻有驅獸符文（已經很淡）。內有石砌火爐、木板床四張、存放乾柴的角落。平時無人駐守，供冒險者臨時避難",
+      "services": {}
+    },
+    {
+      "id": "tess_village",
+      "name": "提斯村",
+      "type": "village",
+      "population": 150,
+      "first_visit": null,
+      "description": "樹海外緣東邊、半天路程的開拓村。木柵圍牆，以伐木和採藥為生。冒險者進出樹海前常在此補給",
+      "services": {}
     }
   ]
 }

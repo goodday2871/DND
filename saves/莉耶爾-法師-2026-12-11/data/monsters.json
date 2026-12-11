@@ -26,7 +26,7 @@
         "皮毛厚重潮濕，覆蓋黑綠色苔蘚",
         "結晶瘤會不規則地脈動，似乎讓牠持續處於痛苦與狂躁中"
       ],
-      "threat": "對一般冒險者為秘銀級",
+      "threat": "秘銀級（公會認定，需一整支秘銀級隊伍討伐）",
       "first_encounter": "第1天",
       "total_killed": 1,
       "analysis": {
@@ -40,7 +40,8 @@
           "水"
         ],
         "identified_as": "受魔素污染的大地之熊"
-      }
+      },
+      "known_as": "黑晶熊（公會的稱呼）"
     },
     {
       "id": "golden_three_tail_wolf",
@@ -54,8 +55,35 @@
         "智慧高，從熊被討伐後一路跟蹤莉耶爾約四百公尺，保持距離觀察",
         "尾巴根部的污染已被莉耶爾淨化"
       ],
-      "threat": "未知，推測為樹海中的高階魔獸或神獸幼體",
+      "threat": "幼體秘銀級，成體神鐵級以上（公會認定，極少目擊）",
       "first_encounter": "第1天深夜",
+      "total_killed": 0
+    },
+    {
+      "id": "blackcrystal_wolf",
+      "name": "黑晶狼（妮雅證詞）",
+      "habitat": "白霧窪地",
+      "traits": [
+        "紅眼",
+        "成群行動",
+        "身上有黑晶"
+      ],
+      "threat": "未知",
+      "first_encounter": null,
+      "total_killed": 0
+    },
+    {
+      "id": "six_legged_crystal_beast",
+      "name": "六足黑晶巨獸（妮雅證詞，正式名稱未知）",
+      "habitat": "白霧窪地",
+      "traits": [
+        "六隻腳",
+        "全身覆滿黑晶",
+        "像蜥蜴又像熊",
+        "力量足以撕開整片林子"
+      ],
+      "threat": "未知，推測至少山銅級",
+      "first_encounter": null,
       "total_killed": 0
     }
   ],

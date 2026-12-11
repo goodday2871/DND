@@ -1,1 +1,17 @@
-{"items":[]}
+{
+  "items": [
+    {
+      "id": "search37_tag_4",
+      "name": "搜索隊員牌（搜三十七・四）",
+      "type": "quest_item",
+      "base_price": 0,
+      "quality": "common",
+      "weight": 0.05,
+      "total_obtained": 1,
+      "total_sold": 0,
+      "total_used": 0,
+      "current_stock": 1,
+      "holder": "葛雷"
+    }
+  ]
+}
