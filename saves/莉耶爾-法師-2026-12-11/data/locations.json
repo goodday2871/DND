@@ -1,0 +1,13 @@
+{
+  "locations": [
+    {
+      "id": "emerald_expanse",
+      "name": "翡翠地域",
+      "type": "forest_sea",
+      "population": 0,
+      "first_visit": "第1天",
+      "features": ["魔素淤積", "超常強大的魔獸", "其他生物的禁地"],
+      "services": {}
+    }
+  ]
+}
