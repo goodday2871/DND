@@ -12,6 +12,19 @@
       "total_used": 0,
       "current_stock": 1,
       "holder": "葛雷"
+    },
+    {
+      "id": "earthvein_warden_heartstone",
+      "name": "地脈守衛的心石",
+      "type": "artifact",
+      "base_price": null,
+      "quality": "legendary",
+      "weight": 1.5,
+      "total_obtained": 1,
+      "total_sold": 0,
+      "total_used": 0,
+      "current_stock": 1,
+      "description": "巖脊地龍死後留下的心石。拳頭大，琥珀色，內部有金色的光緩緩流動，與地脈共鳴。用途未知"
     }
   ]
 }

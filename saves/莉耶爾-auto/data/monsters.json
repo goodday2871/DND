@@ -65,16 +65,25 @@
       "habitat": "白霧窪地",
       "traits": [
         "紅眼",
-        "成群行動",
-        "身上有黑晶"
+        "成群巡邏，排成一列",
+        "背脊到尾巴長著一排黑晶，三隻的黑晶以完全相同的節奏脈動",
+        "每隻身上都有一條極細的黑色魔素線，延伸回霧的深處（偏左），像被拴住",
+        "左前腳到肩膀的毛皮下有舊傷，被黑晶填住"
       ],
-      "threat": "未知",
-      "first_encounter": null,
-      "total_killed": 0
+      "threat": "單隻約金級",
+      "first_encounter": "第4天上午",
+      "total_killed": 3,
+      "size": "肩高約一公尺",
+      "appraisal": {
+        "種族": "樹海灰狼",
+        "狀態": "侵蝕、支配: 瘴核",
+        "備註": "原本是普通的樹海狼群，被抓來支配"
+      },
+      "note": "瘴核崩解後，存活的十二隻黑晶脫落，恢復成普通的樹海灰狼，逃回樹海"
     },
     {
       "id": "six_legged_crystal_beast",
-      "name": "六足黑晶巨獸（妮雅證詞，正式名稱未知）",
+      "name": "巖脊地龍（六足黑晶巨獸）",
       "habitat": "白霧窪地",
       "traits": [
         "六隻腳",
@@ -82,9 +91,16 @@
         "像蜥蜴又像熊",
         "力量足以撕開整片林子"
       ],
-      "threat": "未知，推測至少山銅級",
+      "threat": "山銅級（侵蝕狀態）",
       "first_encounter": null,
-      "total_killed": 0
+      "total_killed": 1,
+      "appraisal": {
+        "種族": "巖脊地龍",
+        "稱號": "地脈守衛",
+        "狀態": "侵蝕 87%、支配: 瘴核、沉睡",
+        "備註": "原本是守護這段地脈的魔獸，被瘴核侵蝕支配"
+      },
+      "note": "瘴核被淨化後恢復意識，向莉耶爾低頭後死去"
     }
   ],
   "encounters": [
@@ -112,6 +128,22 @@
       "quantity": 1,
       "result": "friendly",
       "note": "莉耶爾淨化其尾巴的污染後昏倒，金狼整夜守在她身旁"
+    },
+    {
+      "id": "encounter_004",
+      "date": "第4天上午",
+      "monster_type": "blackcrystal_wolf",
+      "quantity": 3,
+      "result": "victory",
+      "note": "斷空三發同時斬殺。黑線斷裂時霧的呼吸頓了一拍。其中一發斷空穿過狼後切斷一棵大樹，樹開始傾倒"
+    },
+    {
+      "id": "encounter_005",
+      "date": "第4天上午",
+      "monster_type": "six_legged_crystal_beast",
+      "quantity": 1,
+      "result": "victory",
+      "note": "瘴核之戰。核被淨化，地龍死去，狼群解放"
     }
   ]
 }
