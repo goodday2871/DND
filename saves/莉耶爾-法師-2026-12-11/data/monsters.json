@@ -1,1 +1,89 @@
-{"monster_types":[],"encounters":[]}
+{
+  "monster_types": [
+    {
+      "id": "emerald_antler_stag",
+      "name": "翠角巨鹿",
+      "habitat": "翡翠地獄",
+      "size": "肩高約四公尺",
+      "traits": [
+        "鹿角為結晶化的魔素，泛綠光",
+        "以濃郁魔素為食",
+        "低沉的鳴叫會讓森林短暫安靜",
+        "領域意識強，但不主動獵殺"
+      ],
+      "threat": "對一般冒險者為秘銀級以上",
+      "first_encounter": "第1天",
+      "total_killed": 0
+    },
+    {
+      "id": "miasma_bear",
+      "name": "淤魔熊",
+      "habitat": "翡翠地獄深處",
+      "size": "站立約五公尺，四足時肩高約三公尺",
+      "traits": [
+        "體內魔素長期淤積，背上長出黑色結晶瘤",
+        "眼睛泛紅光，對外放的魔素極度敏感，會追著魔素光源跑",
+        "皮毛厚重潮濕，覆蓋黑綠色苔蘚",
+        "結晶瘤會不規則地脈動，似乎讓牠持續處於痛苦與狂躁中"
+      ],
+      "threat": "對一般冒險者為秘銀級",
+      "first_encounter": "第1天",
+      "total_killed": 1,
+      "analysis": {
+        "weak_points": [
+          "背部黑色結晶",
+          "眼睛",
+          "胸口中央的某一點（疑似魔素集中處）"
+        ],
+        "weak_elements": [
+          "光",
+          "水"
+        ],
+        "identified_as": "受魔素污染的大地之熊"
+      }
+    },
+    {
+      "id": "golden_three_tail_wolf",
+      "name": "三尾金狼（莉耶爾心中稱之為芬里爾）",
+      "habitat": "艾諾利亞大樹海",
+      "size": "肩高約一公尺半，身長約三公尺（尚未成年？）",
+      "traits": [
+        "淡金色毛皮，月光下泛出金屬光澤",
+        "三條尾巴，尾尖帶銀藍色微光",
+        "淡金色眼睛",
+        "智慧高，從熊被討伐後一路跟蹤莉耶爾約四百公尺，保持距離觀察",
+        "尾巴根部的污染已被莉耶爾淨化"
+      ],
+      "threat": "未知，推測為樹海中的高階魔獸或神獸幼體",
+      "first_encounter": "第1天深夜",
+      "total_killed": 0
+    }
+  ],
+  "encounters": [
+    {
+      "id": "encounter_001",
+      "date": "第1天",
+      "monster_type": "emerald_antler_stag",
+      "quantity": 1,
+      "result": "peaceful",
+      "note": "莉耶爾觸碰巨鹿，魔素共鳴，巨鹿平靜下來，之後察覺異狀離開"
+    },
+    {
+      "id": "encounter_002",
+      "date": "第1天",
+      "monster_type": "miasma_bear",
+      "quantity": 1,
+      "result": "victory",
+      "note": "冰錐術貫穿胸口的魔素淤積點，結晶瘤碎裂，污染魔素回流大地",
+      "loot_obtained": {}
+    },
+    {
+      "id": "encounter_003",
+      "date": "第1天深夜",
+      "monster_type": "golden_three_tail_wolf",
+      "quantity": 1,
+      "result": "friendly",
+      "note": "莉耶爾淨化其尾巴的污染後昏倒，金狼整夜守在她身旁"
+    }
+  ]
+}
